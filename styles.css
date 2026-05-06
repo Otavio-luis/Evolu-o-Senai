@@ -1,0 +1,44 @@
+body {
+    font-family: Arial;
+    background: lightgray;
+    text-align: center;
+}
+
+h1 {
+    color: red;
+}
+
+a {
+    margin: 5px;
+}
+
+a:hover {
+    color: blue;
+}
+
+img {
+    width: 400px;
+    border-radius: 5px;
+    display: block;
+    margin: 10px auto;
+}
+
+ul, ol {
+    list-style: none;
+    padding: 0;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 10px auto;
+}
+
+td, th {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+th {
+    background: red;
+    color: black;
+}
